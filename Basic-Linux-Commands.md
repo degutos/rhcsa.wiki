@@ -64,3 +64,59 @@ this command will run
 
 
 
+## I/O Redirection
+
+STDIN, STDERR, STDOUT
+
+
+```
+>
+>>
+2> /dev/null
+<
+```
+
+Example:
+
+### Search for word user in a directory /etc
+`$ grep -R user /etc`
+
+PS: If we run this command with standard user we will see many Permission Denied. To redirect errors use:
+`$ grep -R user /etc 2> /dev/null `
+
+
+### Checking Operation System
+
+
+`$ cat /etc/os-release`
+
+or
+
+`$ cat /etc/redhat-release`
+
+
+### List files and directories and order them
+
+#### List ordering by size - bigger first
+`$ ls -lhS`
+
+or reverse order
+`$ ls -lhSr`
+
+#### List ordering by Date/Time - recent first
+
+`$ ls -lht`
+
+or reverse order
+
+`$ ls -lhtr`
+
+### List directory content - will list what is inside of the directory
+
+`$ ls -lh /etc/yum`
+
+### List directory itself
+
+`$ ls -lhd /etc/yum`
+
+
