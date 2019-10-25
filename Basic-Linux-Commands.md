@@ -95,6 +95,8 @@ or
 `$ cat /etc/redhat-release`
 
 
+## Ls command
+
 ### List files and directories and order them
 
 #### List ordering by size - bigger first
