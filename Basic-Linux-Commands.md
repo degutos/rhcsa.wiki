@@ -122,6 +122,10 @@ or reverse order
 `$ ls -lhd /etc/yum`
 
 
+### How to list dir and files with numbers in the name - use option d to list the dir name and not the content on it
+`$ ls -ld /etc/*[0-9]*`
+
+
 ### Cockpit - Redhat reports and gui basic management
 
 
