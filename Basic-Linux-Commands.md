@@ -122,3 +122,16 @@ or reverse order
 `$ ls -lhd /etc/yum`
 
 
+### Cockpit - Redhat reports and gui basic management
+
+
+`$ systemctl enable --now cockpit.socket`
+
+
+- Then open your browser and access port 9090
+
+`127.0.0.1:9090`
+
+
+
+
