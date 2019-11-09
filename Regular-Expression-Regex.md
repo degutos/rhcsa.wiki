@@ -9,25 +9,25 @@
 
 ### Main use
 
-
-$ matches end of the line
-^ matches begining of the line
-* 0 or more times
-? 0 or 1 (? means optional, example -? means could be a dash or nothing) 
-+ 1 or more
-{n} exactly n times
-{n,} n or more 
-{n,n} between n and n 
-. any except new line
-[abc] a,b or c
-[a-z] a,b....z
-[^abc] anything except abc
-\d digit
-\s space
-\w word character
-\n new line
-\t tab
-
+```
+$  - matches end of the line
+^  - matches begining of the line
+* - 0 or more times
+? - 0 or 1 (? means optional, example -? means could be a dash or nothing) 
++ - 1 or more
+{n} - exactly n times
+{n,} - n or more 
+{n,n} - between n and n 
+. - any except new line
+[abc] - a,b or c
+[a-z] - a,b....z
+[^abc] - anything except abc
+\d - digit
+\s - space
+\w - word character
+\n - new line
+\t - tab
+```
 
 ### Example
 
