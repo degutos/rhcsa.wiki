@@ -29,8 +29,5 @@ use number according to the console.
 
 
 
-or F2, F3...
-
-
 
 
